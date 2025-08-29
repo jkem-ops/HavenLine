@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Haven & Line — Interior Design • Master Planning • Project Management</title>
+  <meta name="description" content="Haven & Line: Interior Design • Master Planning • Project Management. Professional, timeless design with rigorous delivery." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home">
+      <span class="mark">H&L</span>
+      <span class="brand-name">Haven & Line</span>
+    </a>
+    <nav class="nav">
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="cta">Contact</a>
+    </nav>
+    <button class="menu" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1505693435848-18b8d3c6f127?q=80&w=1920&auto=format&fit=crop" alt="Calm interior with refined materials" loading="eager">
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content">
+        <h1>Spaces that work — and get people talking.</h1>
+        <p>Interior Design • Master Planning • Project Management</p>
+        <div class="hero-actions">
+          <a href="#work" class="btn">View Work</a>
+          <a href="#contact" class="btn btn-outline">Start a Project</a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div><strong>10+</strong><span>years</span></div>
+        <div><strong>120k</strong><span>sqm planned</span></div>
+        <div><strong>98%</strong><span>on-time delivery</span></div>
+      </div>
+    </section>
+
+    <section id="work" class="section">
+      <div class="section-head">
+        <h2>Selected Work</h2>
+        <p>Residential, workplace, hospitality, and public realm — a curated view of recent projects.</p>
+      </div>
+      <div class="grid projects">
+        <!-- 6 project cards with royalty-free placeholders -->
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1501045661006-fcebe0257c3f?q=80&w=1600&auto=format&fit=crop" alt="Minimal living room with warm palette">
+          <div class="card-body">
+            <h3>North Pier Residence</h3>
+            <p>Soft minimalism for a waterfront home — layered textures and natural light.</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1475855581690-80accde3ae2b?q=80&w=1600&auto=format&fit=crop" alt="Office atrium with timber and glass">
+          <div class="card-body">
+            <h3>Keystone Workplace</h3>
+            <p>Master planned amenity spine boosting collaboration and wellbeing.</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1449247709967-d4461a6a6103?q=80&w=1600&auto=format&fit=crop" alt="Boutique hotel lounge">
+          <div class="card-body">
+            <h3>Wren Hotel</h3>
+            <p>Hospitality interiors balancing intimacy with operational clarity.</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?q=80&w=1600&auto=format&fit=crop" alt="Open plan office">
+          <div class="card-body">
+            <h3>Arc Labs HQ</h3>
+            <p>Phased delivery of future-proof workspace with resilient systems.</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1600&auto=format&fit=crop" alt="Kitchen and dining area">
+          <div class="card-body">
+            <h3>Harbor Loft</h3>
+            <p>Adaptive reuse — concrete, oak, and brass to elevate daily rituals.</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1470309864661-68328b2cd0a5?q=80&w=1600&auto=format&fit=crop" alt="Exterior public space">
+          <div class="card-body">
+            <h3>Union Square</h3>
+            <p>Public realm framework connecting transit, culture, and commerce.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="services" class="section alt">
+      <div class="section-head">
+        <h2>Services</h2>
+        <p>End-to-end delivery — from vision to handover.</p>
+      </div>
+      <div class="grid services">
+        <div class="service reveal">
+          <h3>Interior Design</h3>
+          <ul>
+            <li>Concept to technical packages</li>
+            <li>Materiality & FF&E curation</li>
+            <li>Lighting & acoustics integration</li>
+          </ul>
+        </div>
+        <div class="service reveal">
+          <h3>Master Planning</h3>
+          <ul>
+            <li>Site strategy & frameworks</li>
+            <li>Phasing & infrastructure</li>
+            <li>Stakeholder engagement</li>
+          </ul>
+        </div>
+        <div class="service reveal">
+          <h3>Project Management</h3>
+          <ul>
+            <li>Budget & programme control</li>
+            <li>Procurement & risk management</li>
+            <li>On-site coordination to PC</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="split">
+        <div class="copy reveal">
+          <h2>About Haven & Line</h2>
+          <p>We shape spaces with clarity and care. Our process pairs design excellence with robust delivery — ensuring what’s drawn is what’s built.</p>
+          <div class="pillbar">
+            <span class="pill">RIBA stages 0–7</span>
+            <span class="pill">LEED & BREEAM aware</span>
+            <span class="pill">Supplier-agnostic</span>
+          </div>
+        </div>
+        <div class="media reveal">
+          <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1600&auto=format&fit=crop" alt="Team collaborating over plans">
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="section-head">
+        <h2>Start a project</h2>
+        <p>Tell us about your brief — we’ll respond within one business day.</p>
+      </div>
+      <div class="grid contact-grid">
+        <form class="contact-form reveal" method="POST" action="https://formspree.io/f/mayplaceholder">
+          <div class="row">
+            <label>Name<input name="name" placeholder="Your name" required></label>
+            <label>Email<input name="email" type="email" placeholder="your@company.com" required></label>
+          </div>
+          <label>Project Type
+            <select name="type" required>
+              <option>Interior Design</option>
+              <option>Master Planning</option>
+              <option>Project Management</option>
+            </select>
+          </label>
+          <label>Message<textarea name="message" rows="5" placeholder="Tell us a little about the site, scope, timeline, and budget."></textarea></label>
+          <button class="btn" type="submit">Send</button>
+          <p class="form-note">Prefer email? <a href="mailto:hello@example.com">hello@example.com</a></p>
+        </form>
+        <div class="contact-details reveal">
+          <div class="card-body">
+            <h3>Contact</h3>
+            <p><strong>Email:</strong> <a href="mailto:hello@example.com">hello@example.com</a><br>
+            <strong>Phone:</strong> <a href="tel:+35315550100">+353 1 555 0100</a><br>
+            <strong>Location:</strong> Dublin, Ireland</p>
+            <div id="map" class="map"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Haven & Line. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
